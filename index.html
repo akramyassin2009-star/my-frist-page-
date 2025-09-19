@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>صفحتي الخاصة</title>
+    <style>
+        body {
+            background-color: #fff9c4; /* لون خلفية فاتح */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #ff9800; /* عنوان برتقالي */
+        }
+        p {
+            color: #388e3c; /* نص أخضر */
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #03a9f4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0288d1;
+        }
+    </style>
+</head>
+<body>
+    <h1>مرحبا بيكي!</h1>
+    <p>دي الصفحة الخاصة بيا.</p>
+
+    <button onclick="alert('أهلا بيكي في الصفحة!')">اضغطي هنا</button>
+
+    <script>
+        // كلمة مرور بسيطة
+        var password = prompt("ادخلي كلمة المرور:");
+        if(password === "1234"){
+            console.log("تم الدخول بنجاح");
+        } else {
+            document.body.innerHTML = "<h1>كلمة مرور غلط</h1>";
+        }
+    </script>
+</body>
+</html>>
